@@ -18,14 +18,6 @@
 
 [CC BY 4.0 知识共享署名 4.0 国际许可协议](https://creativecommons.org/licenses/by/4.0/deed.zh) · 全文见仓库根目录 [LICENSE](LICENSE)
 
-## 代码推送与镜像同步说明
-
-本项目的代码推送流程如下：
-
-```text
-本地代码 → AtomGit → 自动镜像同步 → 腾讯云 CNB / GitHub / Gitee
-```
-
 ## 你可以在这些地方找到我 (Find Me Here)
 
 <p align="center">
